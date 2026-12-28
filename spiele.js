@@ -35,10 +35,10 @@ window.SPIELE = [
     id: "ink-wars-experiment",
     name: "Ink Wars Experiment",
     art: "Kampfspiel",
-    version: "0.1",
+    version: "1.2",
     bild: "bilder/ink-wars-experiment.jpg",
     bildText: "Worria, Gustaf, Gelber Mann und Kevin im Dorf",
-    kurz: "Worria, Gelber Mann, Gustaf und Kevin treten gegeneinander an.",
-    lang: "Worria, Gelber Mann, Gustaf und Kevin gegeneinander, mit der Steuerung aus The Worria."
+    kurz: "Worria, Gelber Mann und Der Kartenmacher treten gegeneinander an.",
+    lang: "Worria, Gelber Mann und Der Kartenmacher gegeneinander. Neu: Pinselstriche werden zu Wänden, und aus Tinte entstehen Männchen."
   }
 ];
