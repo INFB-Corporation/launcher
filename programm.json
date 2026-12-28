@@ -1,0 +1,69 @@
+{
+ "launcher": "1.0.0",
+ "spiele": [
+  {
+   "id": "the-worria",
+   "name": "The Worria",
+   "art": "Metroidvania",
+   "version": "0.14",
+   "stand": 1,
+   "kurz": "Kämpfe dich mit deinem Mond durch eine riesige, zusammenhängende Welt. Spielbar als Worria oder Gelber Mann.",
+   "lang": "Kämpfe dich mit deinem Mond durch eine riesige, zusammenhängende Welt. Besiege Bosse wie Gustaf und schalte neue Fähigkeiten frei.",
+   "exe": "The Worria.exe",
+   "bild": "the-worria.jpg",
+   "bildText": "Worria steht mit seinem Kegel vor dem schwarzen Mond",
+   "datei": "the-worria-1.infb",
+   "bytes": 69533720,
+   "bytesOffen": 146124560,
+   "groesse": "70 MB"
+  },
+  {
+   "id": "infinity-balls",
+   "name": "Infinity Balls",
+   "art": "Kartenspiel",
+   "version": "Neu",
+   "stand": 1,
+   "kurz": "Sammle 100 Karten und werde der Beste der Schule. Auch online gegen Freunde.",
+   "lang": "Sammle 100 Karten, besiege deine Mitschüler von Klasse 5 bis 10 und spiele online gegen Freunde.",
+   "exe": "Infinity Balls Neu.exe",
+   "bild": "infinity-balls.jpg",
+   "bildText": "Fünf Karten aus Infinity Balls als Fächer",
+   "datei": "infinity-balls-1.infb",
+   "bytes": 72334322,
+   "bytesOffen": 147757280,
+   "groesse": "72 MB"
+  },
+  {
+   "id": "ink-wars",
+   "name": "Ink Wars",
+   "art": "Kampfspiel",
+   "version": "0.8",
+   "stand": 1,
+   "kurz": "Kampfspiel mit zehn Figuren aus Infinity Balls und The Entity als Boss.",
+   "lang": "Zehn Figuren aus Infinity Balls kämpfen mit Tinte. Am Ende des Turms wartet The Entity.",
+   "exe": "Ink Wars.exe",
+   "bild": "ink-wars.jpg",
+   "bildText": "Sechs Kämpfer aus Ink Wars um das Logo",
+   "datei": "ink-wars-1.infb",
+   "bytes": 76237591,
+   "bytesOffen": 154329856,
+   "groesse": "76 MB"
+  },
+  {
+   "id": "ink-wars-experiment",
+   "name": "Ink Wars Experiment",
+   "art": "Kampfspiel",
+   "version": "0.1",
+   "stand": 1,
+   "kurz": "Worria, Gelber Mann, Gustaf und Kevin treten gegeneinander an.",
+   "lang": "Worria, Gelber Mann, Gustaf und Kevin gegeneinander, mit der Steuerung aus The Worria.",
+   "exe": "Ink Wars Experiment.exe",
+   "bild": "ink-wars-experiment.jpg",
+   "bildText": "Worria, Gustaf, Gelber Mann und Kevin im Dorf",
+   "datei": "ink-wars-experiment-1.infb",
+   "bytes": 33694404,
+   "bytesOffen": 108787200,
+   "groesse": "34 MB"
+  }
+ ]
+}
