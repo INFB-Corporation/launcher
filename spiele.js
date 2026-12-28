@@ -5,7 +5,7 @@ window.SPIELE = [
     id: "the-worria",
     name: "The Worria",
     art: "Metroidvania",
-    version: "0.14",
+    version: "0.14.1",
     bild: "bilder/the-worria.jpg",
     bildText: "Worria steht mit seinem Kegel vor dem schwarzen Mond",
     kurz: "Kämpfe dich mit deinem Mond durch eine riesige, zusammenhängende Welt. Spielbar als Worria oder Gelber Mann.",
