@@ -25,7 +25,7 @@ window.SPIELE = [
     id: "ink-wars-experiment",
     name: "Ink Wars",
     art: "Kampfspiel",
-    version: "2.1",
+    version: "2.2",
     bild: "bilder/ink-wars-2.jpg",
     bildText: "Worria, Gelber Mann und Der Kartenmacher vor dem Dorf",
     kurz: "Kampfspiel für bis zu 6 Spieler, online mit Freunden oder gegen Bots.",
