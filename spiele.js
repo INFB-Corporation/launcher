@@ -25,10 +25,10 @@ window.SPIELE = [
     id: "ink-wars-experiment",
     name: "Ink Wars Experiment",
     art: "Kampfspiel",
-    version: "1.4",
+    version: "2.0",
     bild: "bilder/ink-wars-experiment.jpg",
     bildText: "Worria, Gustaf, Gelber Mann und Kevin im Dorf",
-    kurz: "Worria, Gelber Mann und Der Kartenmacher treten gegeneinander an.",
-    lang: "Worria, Gelber Mann und Der Kartenmacher gegeneinander. Neu: Bots mit 1 bis 7 Sternen. Der mit 7 denkt voraus und ist fast unbesiegbar."
+    kurz: "Kampfspiel für bis zu 6 Spieler, online mit Freunden oder gegen Bots.",
+    lang: "Worria, Gelber Mann und Der Kartenmacher kämpfen gegeneinander. Neu: online mit bis zu 6 Spielern, Teams und fünf neue Maps."
   }
 ];
