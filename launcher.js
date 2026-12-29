@@ -115,7 +115,7 @@
     return ["Launcher", el("div", { klasse: "stapel" }, el("h1", {}, "INFB Launcher"),
       el("div", { klasse: "kasten" }, el("p", {}, "Alle Spiele an einem Ort: installieren, spielen, aktualisieren. Deine Spielzeit siehst du auch."),
         el("div", {}, el("a", { klasse: "knopf voll gross", href: "programm/INFB-Launcher-Setup.exe", download: "" }, "Für Windows herunterladen")),
-        el("p", { klasse: "leise" }, "Version 1.0.0, 97 MB. Du brauchst ein Konto mit Einladungscode."),
+        el("p", { klasse: "leise" }, "Version 1.1.0, 96 MB. Du brauchst ein Konto mit Einladungscode."),
         el("p", { klasse: "leise" }, "Windows zeigt beim ersten Start vielleicht eine Warnung, weil der Launcher keine gekaufte Signatur hat. Hast du ihn von dieser Seite, klick auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.")))];
   }
 

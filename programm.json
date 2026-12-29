@@ -1,5 +1,12 @@
 {
- "launcher": "1.0.0",
+ "launcher": "1.1.0",
+ "setup": {
+  "bytes": 96396241,
+  "sha256": "b38e26f842a390eb2c541aad86ef414930306144a072af2766f0837e07361e98"
+ },
+ "entfernt": [
+  "ink-wars"
+ ],
  "spiele": [
   {
    "id": "the-worria",
@@ -35,15 +42,15 @@
   },
   {
    "id": "ink-wars-experiment",
-   "name": "Ink Wars Experiment",
+   "name": "Ink Wars",
    "art": "Kampfspiel",
    "version": "2.0",
    "stand": 5,
    "kurz": "Kampfspiel für bis zu 6 Spieler, online mit Freunden oder gegen Bots.",
    "lang": "Worria, Gelber Mann und Der Kartenmacher kämpfen gegeneinander. Neu: online mit bis zu 6 Spielern, Teams und fünf neue Maps.",
    "exe": "Ink Wars Experiment.exe",
-   "bild": "ink-wars-experiment.jpg",
-   "bildText": "Worria, Gustaf, Gelber Mann und Kevin im Dorf",
+   "bild": "ink-wars-2.jpg",
+   "bildText": "Worria, Gelber Mann und Der Kartenmacher vor dem Dorf",
    "datei": "ink-wars-experiment-5.infb",
    "bytes": 40600884,
    "bytesOffen": 115811688,
