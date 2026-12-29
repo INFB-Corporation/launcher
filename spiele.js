@@ -22,16 +22,6 @@ window.SPIELE = [
     lang: "Sammle 100 Karten, besiege deine Mitschüler von Klasse 5 bis 10 und spiele online gegen Freunde. Neu: 2 gegen 2 mit drei Freunden."
   },
   {
-    id: "ink-wars",
-    name: "Ink Wars",
-    art: "Kampfspiel",
-    version: "0.8",
-    bild: "bilder/ink-wars.jpg",
-    bildText: "Sechs Kämpfer aus Ink Wars um das Logo",
-    kurz: "Kampfspiel mit zehn Figuren aus Infinity Balls und The Entity als Boss.",
-    lang: "Zehn Figuren aus Infinity Balls kämpfen mit Tinte. Am Ende des Turms wartet The Entity."
-  },
-  {
     id: "ink-wars-experiment",
     name: "Ink Wars Experiment",
     art: "Kampfspiel",

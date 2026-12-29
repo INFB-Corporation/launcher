@@ -34,22 +34,6 @@
    "groesse": "75 MB"
   },
   {
-   "id": "ink-wars",
-   "name": "Ink Wars",
-   "art": "Kampfspiel",
-   "version": "0.8",
-   "stand": 1,
-   "kurz": "Kampfspiel mit zehn Figuren aus Infinity Balls und The Entity als Boss.",
-   "lang": "Zehn Figuren aus Infinity Balls kämpfen mit Tinte. Am Ende des Turms wartet The Entity.",
-   "exe": "Ink Wars.exe",
-   "bild": "ink-wars.jpg",
-   "bildText": "Sechs Kämpfer aus Ink Wars um das Logo",
-   "datei": "ink-wars-1.infb",
-   "bytes": 76237591,
-   "bytesOffen": 154329856,
-   "groesse": "76 MB"
-  },
-  {
    "id": "ink-wars-experiment",
    "name": "Ink Wars Experiment",
    "art": "Kampfspiel",
