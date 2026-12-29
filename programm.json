@@ -44,16 +44,16 @@
    "id": "ink-wars-experiment",
    "name": "Ink Wars",
    "art": "Kampfspiel",
-   "version": "2.0",
-   "stand": 5,
+   "version": "2.1",
+   "stand": 6,
    "kurz": "Kampfspiel für bis zu 6 Spieler, online mit Freunden oder gegen Bots.",
    "lang": "Worria, Gelber Mann und Der Kartenmacher kämpfen gegeneinander. Neu: online mit bis zu 6 Spielern, Teams und fünf neue Maps.",
    "exe": "Ink Wars Experiment.exe",
    "bild": "ink-wars-2.jpg",
    "bildText": "Worria, Gelber Mann und Der Kartenmacher vor dem Dorf",
-   "datei": "ink-wars-experiment-5.infb",
-   "bytes": 40600884,
-   "bytesOffen": 115811688,
+   "datei": "ink-wars-experiment-6.infb",
+   "bytes": 40599055,
+   "bytesOffen": 115809592,
    "groesse": "41 MB"
   }
  ]
