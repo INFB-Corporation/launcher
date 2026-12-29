@@ -15,11 +15,11 @@ window.SPIELE = [
     id: "infinity-balls",
     name: "Infinity Balls",
     art: "Kartenspiel",
-    version: "Neu",
+    version: "7",
     bild: "bilder/infinity-balls.jpg",
     bildText: "Fünf Karten aus Infinity Balls als Fächer",
-    kurz: "Sammle 100 Karten und werde der Beste der Schule. Auch online gegen Freunde.",
-    lang: "Sammle 100 Karten, besiege deine Mitschüler von Klasse 5 bis 10 und spiele online gegen Freunde."
+    kurz: "Sammle 100 Karten und werde der Beste der Schule. Auch online gegen Freunde und 2 gegen 2.",
+    lang: "Sammle 100 Karten, besiege deine Mitschüler von Klasse 5 bis 10 und spiele online gegen Freunde. Neu: 2 gegen 2 mit drei Freunden."
   },
   {
     id: "ink-wars",
